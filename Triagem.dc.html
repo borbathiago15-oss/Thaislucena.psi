@@ -85,7 +85,7 @@
             <div style="display:flex;flex-wrap:wrap;gap:18px">
               <div style="flex:1 1 180px;min-width:0;display:flex;flex-direction:column;gap:8px">
                 <label for="t-idade" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B665F">Sua idade *</label>
-                <input id="t-idade" class="tl-campo" type="number" min="15" max="110" inputmode="numeric" placeholder="Ex.: 28" value="{{ idade }}" onChange="{{ setIdade }}">
+                <input id="t-idade" class="tl-campo" type="number" min="12" max="110" inputmode="numeric" placeholder="Ex.: 28" value="{{ idade }}" onChange="{{ setIdade }}">
                 <sc-if value="{{ eIdade }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font-size:12.5px;color:#98553F">Informe uma idade válida.</span></sc-if>
               </div>
               <div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px">
@@ -93,8 +93,8 @@
                 <input id="t-cidade" class="tl-campo" type="text" autocomplete="address-level2" placeholder="Ex.: Recife — PE" value="{{ cidade }}" onChange="{{ setCidade }}">
               </div>
             </div>
-            <sc-if value="{{ menor15 }}" hint-placeholder-val="{{ false }}">
-              <span role="alert" style="font-size:13px;color:#98553F;line-height:1.7;background:#F7EDE7;border-radius:6px;padding:12px 14px">O atendimento é a partir dos 15 anos. Para outras faixas etárias, posso indicar profissionais de referência — é só me chamar no WhatsApp.</span>
+            <sc-if value="{{ menor12 }}" hint-placeholder-val="{{ false }}">
+              <span role="alert" style="font-size:13px;color:#98553F;line-height:1.7;background:#F7EDE7;border-radius:6px;padding:12px 14px">O atendimento é a partir dos 12 anos. Para outras faixas etárias, posso indicar profissionais de referência — é só me chamar no WhatsApp.</span>
             </sc-if>
             <sc-if value="{{ menor18 }}" hint-placeholder-val="{{ false }}">
               <span style="font-size:13px;color:#4E4A45;line-height:1.7;background:#F2E7DF;border-radius:6px;padding:12px 14px">Para menores de 18 anos, o atendimento é acordado com o responsável legal. Conversamos sobre isso no primeiro contato.</span>
@@ -218,7 +218,7 @@ class Component extends DCLogic {
     const idade = parseInt(this.state.idade, 10);
     if (etapa === 1) return {
       nome: this.state.nome.trim().length >= 2,
-      idade: !isNaN(idade) && idade >= 15 && idade <= 110,
+      idade: !isNaN(idade) && idade >= 12 && idade <= 110,
       modalidade: !!this.state.modalidade
     };
     if (etapa === 2) return { aceite: !!this.state.aceite };
@@ -286,8 +286,8 @@ class Component extends DCLogic {
       eIdade: t && s.etapa === 1 && !v.idade,
       eModal: t && s.etapa === 1 && !v.modalidade,
       eAceite: t && s.etapa === 2 && !v.aceite,
-      menor15: !isNaN(idadeNum) && idadeNum > 0 && idadeNum < 15,
-      menor18: !isNaN(idadeNum) && idadeNum >= 15 && idadeNum < 18,
+      menor12: !isNaN(idadeNum) && idadeNum > 0 && idadeNum < 12,
+      menor18: !isNaN(idadeNum) && idadeNum >= 12 && idadeNum < 18,
 
       temas: this.TEMAS.map(nome => {
         const on = s.temas.includes(nome);

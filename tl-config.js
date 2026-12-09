@@ -8,7 +8,7 @@ window.TL_CONFIG = {
   crp:        "CRP 02/34594",
   cidade:     "Recife — PE",
   atendimento:"Atendimento psicológico online e presencial",
-  publico:    "Psicoterapia para adolescentes a partir de 15 anos e adultos",
+  publico:    "Psicoterapia para adolescentes a partir de 12 anos e adultos",
 
   telefone:      "(81) 97310-9119",
   telefoneLink:  "+5581973109119",

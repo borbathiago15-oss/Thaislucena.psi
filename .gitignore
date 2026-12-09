@@ -16,3 +16,4 @@ desktop.ini
 .env.*
 .dev.vars
 .wrangler/
+.wrangler/

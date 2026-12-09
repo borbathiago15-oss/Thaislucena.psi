@@ -4,3 +4,15 @@ _backup_*/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Credenciais — nunca versionar (repositório é público)
+*token*
+*secret*
+*credential*
+*.pem
+*.key
+*.p12
+.env
+.env.*
+.dev.vars
+.wrangler/

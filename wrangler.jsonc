@@ -1,0 +1,9 @@
+{
+  // Worker que serve o site thaislucenapsi.com.br (somente assets estáticos).
+  // Domínios já ligados no painel: thaislucenapsi.com.br e www.
+  "name": "dry-mountain-23cf",
+  "compatibility_date": "2026-08-25",
+  "assets": {
+    "directory": "./"
+  }
+}

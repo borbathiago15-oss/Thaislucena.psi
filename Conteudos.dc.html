@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Conteúdos sobre saúde emocional | Thaís Lucena, Psicóloga Clínica</title>
+<meta name="description" content="Textos sobre ansiedade, psicoterapia, autoconhecimento e saúde emocional, escritos por Thaís Lucena, Psicóloga Clínica em Recife.">
+<link rel="canonical" href="https://thaislucenapsi.com.br/Conteudos.dc.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thaís Lucena — Psicóloga Clínica">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://thaislucenapsi.com.br/Conteudos.dc.html">
+<meta property="og:title" content="Conteúdos sobre saúde emocional | Thaís Lucena">
+<meta property="og:description" content="Textos sobre ansiedade, psicoterapia, autoconhecimento e saúde emocional, escritos por Thaís Lucena, Psicóloga Clínica em Recife.">
+<meta property="og:image" content="https://thaislucenapsi.com.br/assets/og-thais-lucena.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Conteúdos sobre saúde emocional | Thaís Lucena">
+<meta name="twitter:description" content="Textos sobre ansiedade, psicoterapia, autoconhecimento e saúde emocional, escritos por Thaís Lucena, Psicóloga Clínica em Recife.">
+<meta name="twitter:image" content="https://thaislucenapsi.com.br/assets/og-thais-lucena.jpg">
+<meta name="theme-color" content="#F2E7DF">
+<meta name="author" content="Thaís Lucena — CRP 02/34594">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/tl-icon-192.png">
+<link rel="apple-touch-icon" href="assets/tl-icon-180.png">
+<link rel="stylesheet" href="tl-theme.css">
+<script src="tl-config.js"></script>
+<script src="tl-motion.js"></script>
+</helmet>
+<dc-import name="Nav" active="conteudos" hint-size="100%,0px"></dc-import>
+<main style="padding-top:86px">
+
+  <section data-screen-label="Abertura" aria-label="Conteúdos" style="background:#F2E7DF;padding:clamp(56px,8vw,104px) clamp(20px,4vw,48px) clamp(32px,4vw,48px)">
+    <div style="max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+      <span style="font-size:11px;letter-spacing:.30em;text-transform:uppercase;color:#B76F59">Conteúdos</span>
+      <h1 style="font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(30px,4vw,52px);line-height:1.18;margin:0;text-wrap:pretty">Reflexões sobre o que sentimos.</h1>
+      <p style="font-size:16.5px;font-weight:300;line-height:1.9;color:#4E4A45;margin:0;text-wrap:pretty">Textos sobre saúde emocional, comportamento, autoconhecimento e os caminhos possíveis para compreender o que sentimos. Conteúdo informativo — não substitui avaliação psicológica individual.</p>
+      <div role="group" aria-label="Filtrar por categoria" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px">
+        <sc-for list="{{ categorias }}" as="c" hint-placeholder-count="5">
+          <button onClick="{{ c.pick }}" aria-pressed="{{ c.ativa }}" style="font-family:Montserrat,sans-serif;font-size:13px;letter-spacing:.03em;color:{{ c.color }};background:{{ c.bg }};border:1px solid {{ c.border }};border-radius:999px;padding:10px 20px;cursor:pointer;transition:background .25s,color .25s">{{ c.nome }}</button>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Lista" aria-label="Lista de conteúdos" style="background:#F2E7DF;padding:clamp(28px,4vw,44px) clamp(20px,4vw,48px) clamp(64px,9vw,120px)">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(26px,3vw,40px)">
+      <sc-for list="{{ artigos }}" as="art" hint-placeholder-count="4">
+        <a href="{{ art.href }}" style="display:flex;flex-direction:column;background:#FFFFFF;border-radius:8px;overflow:hidden;color:#383838" style-hover="color:#98553F">
+          <img src="{{ art.foto }}" alt="{{ art.alt }}" width="360" height="450" loading="lazy" style="width:100%;display:block;aspect-ratio:4/5;object-fit:cover;object-position:center center">
+          <span style="display:flex;flex-direction:column;gap:11px;padding:24px 24px 28px">
+            <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#7B8278">{{ art.categoria }}</span>
+            <span style="font-family:'Playfair Display',serif;font-size:21px;line-height:1.35;font-weight:500;text-wrap:pretty">{{ art.titulo }}</span>
+            <span style="font-size:14.5px;font-weight:300;line-height:1.8;color:#6B665F">{{ art.resumo }}</span>
+            <span style="font-size:12px;color:#80786F;margin-top:2px">{{ art.meta }}</span>
+          </span>
+        </a>
+      </sc-for>
+    </div>
+    <sc-if value="{{ vazio }}" hint-placeholder-val="{{ false }}">
+      <p style="max-width:1100px;margin:0 auto;font-size:15px;color:#6B665F">Ainda não há conteúdos publicados nesta categoria.</p>
+    </sc-if>
+  </section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { cat: 'Todos' };
+  renderVals() {
+    const todos = [
+      { slug:'ansiedade', categoria:'Ansiedade', foto:'assets/foto-06-acolhimento.webp', alt:'Thaís Lucena sentada em uma poltrona, no consultório', titulo:'Quando a preocupação ocupa mais espaço do que deveria', resumo:'O que caracteriza a ansiedade, como ela se manifesta no corpo e nos pensamentos, e quando pode fazer sentido buscar ajuda profissional.', meta:'6 min de leitura' },
+      { slug:'primeira-sessao', categoria:'Psicoterapia', foto:'assets/foto-02-sobre-thais.webp', alt:'Thaís Lucena sorrindo, sentada no consultório', titulo:'O que esperar da primeira sessão de psicoterapia', resumo:'Um convite para conhecer, sem mistério, como começa um processo terapêutico: acolhimento, escuta e a construção de um espaço seguro.', meta:'5 min de leitura' },
+      { slug:'autoconhecimento', categoria:'Autoconhecimento', foto:'assets/foto-04-vamos-conversar.webp', alt:'Thaís Lucena sorrindo, em pé no consultório', titulo:'Compreender o que você sente muda a forma como você vive', resumo:'Por que nomear emoções e reconhecer padrões de pensamento é o primeiro passo para construir mudanças possíveis e significativas.', meta:'7 min de leitura' },
+      { slug:'saude-emocional', categoria:'Saúde emocional', foto:'assets/foto-03-atendimento-online.webp', alt:'Thaís Lucena diante do notebook, em atendimento psicológico online', titulo:'Cuidar da saúde emocional também é um hábito', resumo:'Pequenas práticas de atenção ao que você sente — e por que a constância importa mais do que grandes mudanças.', meta:'5 min de leitura' }
+    ];
+    const cats = ['Todos', ...new Set(todos.map(a => a.categoria))];
+    const artigos = this.state.cat === 'Todos' ? todos : todos.filter(a => a.categoria === this.state.cat);
+    return {
+      artigos: artigos.map(a => ({ ...a, href: 'Artigo.dc.html?a=' + a.slug })),
+      vazio: artigos.length === 0,
+      categorias: cats.map(nome => ({
+        nome,
+        pick: () => this.setState({ cat: nome }),
+        ativa: nome === this.state.cat,
+        bg: nome === this.state.cat ? '#B76F59' : 'transparent',
+        color: nome === this.state.cat ? '#FFFFFF' : '#4E4A45',
+        border: nome === this.state.cat ? '#B76F59' : '#C8B8A6'
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Triagem inicial | Thaís Lucena, Psicóloga Clínica</title>
+<meta name="description" content="Questionário breve de pré-atendimento. Suas respostas viram uma mensagem organizada que você envia pelo WhatsApp para Thaís Lucena, Psicóloga Clínica em Recife.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://thaislucenapsi.com.br/Triagem.dc.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thaís Lucena — Psicóloga Clínica">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://thaislucenapsi.com.br/Triagem.dc.html">
+<meta property="og:title" content="Triagem inicial | Thaís Lucena">
+<meta property="og:description" content="Questionário breve de pré-atendimento. Suas respostas viram uma mensagem organizada que você envia pelo WhatsApp para Thaís Lucena, Psicóloga Clínica em Recife.">
+<meta property="og:image" content="https://thaislucenapsi.com.br/assets/og-thais-lucena.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Triagem inicial | Thaís Lucena">
+<meta name="twitter:description" content="Questionário breve de pré-atendimento. Suas respostas viram uma mensagem organizada que você envia pelo WhatsApp para Thaís Lucena, Psicóloga Clínica em Recife.">
+<meta name="twitter:image" content="https://thaislucenapsi.com.br/assets/og-thais-lucena.jpg">
+<meta name="theme-color" content="#F2E7DF">
+<meta name="author" content="Thaís Lucena — CRP 02/34594">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/tl-icon-192.png">
+<link rel="apple-touch-icon" href="assets/tl-icon-180.png">
+<link rel="stylesheet" href="tl-theme.css">
+<script src="tl-config.js"></script>
+<script src="tl-motion.js"></script>
+<style>
+.tl-campo{font-family:Montserrat,sans-serif;font-size:15.5px;font-weight:300;color:#383838;background:#FFFFFF;border:1px solid #D8CCC0;border-radius:6px;padding:14px 16px;width:100%;box-sizing:border-box;outline-color:#B76F59}
+.tl-campo:focus{border-color:#B76F59}
+.tl-passos{display:flex;gap:8px;flex-wrap:wrap}
+.tl-passo{display:flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.02em;padding:9px 14px;border-radius:999px;border:1px solid #D8CCC0;background:transparent;color:#80786F}
+.tl-passo b{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;font-size:11px;font-weight:500;background:#D8CCC0;color:#FFFFFF}
+.tl-passo.on{border-color:#B76F59;background:#B76F59;color:#FFFFFF}
+.tl-passo.on b{background:rgba(255,255,255,.28);color:#FFFFFF}
+.tl-passo.ok{border-color:#B76F59;color:#B76F59}
+.tl-passo.ok b{background:#B76F59;color:#FFFFFF}
+@media (max-width:560px){.tl-passo{font-size:11.5px;padding:8px 12px}}
+</style>
+</helmet>
+<dc-import name="Nav" active="triagem" hint-size="100%,0px"></dc-import>
+<main style="padding-top:86px">
+
+  <section data-screen-label="Abertura" aria-label="Triagem inicial" style="background:#F2E7DF;padding:clamp(44px,6vw,76px) clamp(20px,4vw,48px) clamp(20px,3vw,28px)">
+    <div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:16px">
+      <span style="font-size:11px;letter-spacing:.30em;text-transform:uppercase;color:#B76F59">Pré-atendimento</span>
+      <h1 style="font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(28px,3.8vw,44px);line-height:1.2;margin:0">Triagem inicial</h1>
+      <p style="font-size:16px;font-weight:300;line-height:1.85;color:#4E4A45;margin:0;text-wrap:pretty">São <strong style="font-weight:500;color:#383838">2 etapas</strong>, cerca de 2 minutos. Ao final, suas respostas viram uma mensagem que <strong style="font-weight:500;color:#383838">você mesma(o) envia</strong> pelo WhatsApp — assim nossa primeira conversa já começa com contexto. Nada é armazenado neste site.</p>
+    </div>
+  </section>
+
+  <section id="tl-form" data-screen-label="Formulário" aria-label="Questionário" style="background:#F2E7DF;padding:0 clamp(20px,4vw,48px) clamp(56px,8vw,104px);scroll-margin-top:100px">
+    <div style="max-width:720px;margin:0 auto">
+
+      <div class="tl-passos" role="list" aria-label="Etapas" style="margin-bottom:18px">
+        <sc-for list="{{ passos }}" as="p" hint-placeholder-count="3">
+          <span role="listitem" class="tl-passo {{ p.cls }}" aria-current="{{ p.atual }}"><b>{{ p.n }}</b>{{ p.nome }}</span>
+        </sc-for>
+      </div>
+
+      <form onSubmit="{{ avancar }}" style="background:#FFFFFF;border-radius:8px;padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;gap:24px;box-shadow:0 2px 20px rgba(56,56,56,0.05)">
+
+        <!-- ETAPA 1 — TODAS AS RESPOSTAS -->
+        <sc-if value="{{ e1 }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;flex-direction:column;gap:26px">
+            <div>
+              <h2 style="font-family:'Playfair Display',serif;font-weight:500;font-size:23px;margin:0">Conte um pouco sobre você</h2>
+              <p style="font-size:14px;font-weight:300;color:#6B665F;line-height:1.7;margin:8px 0 0">Só o nome, a idade e a modalidade são obrigatórios. O resto é opcional — responda o que fizer sentido.</p>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <label for="t-nome" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B665F">Como você gostaria de ser chamada(o)? *</label>
+              <input id="t-nome" class="tl-campo" type="text" autocomplete="given-name" placeholder="Seu primeiro nome" value="{{ nome }}" onChange="{{ setNome }}">
+              <sc-if value="{{ eNome }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font-size:12.5px;color:#98553F">Por favor, informe seu nome.</span></sc-if>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:18px">
+              <div style="flex:1 1 180px;min-width:0;display:flex;flex-direction:column;gap:8px">
+                <label for="t-idade" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B665F">Sua idade *</label>
+                <input id="t-idade" class="tl-campo" type="number" min="15" max="110" inputmode="numeric" placeholder="Ex.: 28" value="{{ idade }}" onChange="{{ setIdade }}">
+                <sc-if value="{{ eIdade }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font-size:12.5px;color:#98553F">Informe uma idade válida.</span></sc-if>
+              </div>
+              <div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px">
+                <label for="t-cidade" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B665F">Cidade onde você mora</label>
+                <input id="t-cidade" class="tl-campo" type="text" autocomplete="address-level2" placeholder="Ex.: Recife — PE" value="{{ cidade }}" onChange="{{ setCidade }}">
+              </div>
+            </div>
+            <sc-if value="{{ menor15 }}" hint-placeholder-val="{{ false }}">
+              <span role="alert" style="font-size:13px;color:#98553F;line-height:1.7;background:#F7EDE7;border-radius:6px;padding:12px 14px">O atendimento é a partir dos 15 anos. Para outras faixas etárias, posso indicar profissionais de referência — é só me chamar no WhatsApp.</span>
+            </sc-if>
+            <sc-if value="{{ menor18 }}" hint-placeholder-val="{{ false }}">
+              <span style="font-size:13px;color:#4E4A45;line-height:1.7;background:#F2E7DF;border-radius:6px;padding:12px 14px">Para menores de 18 anos, o atendimento é acordado com o responsável legal. Conversamos sobre isso no primeiro contato.</span>
+            </sc-if>
+
+            <div style="border-top:1px solid #D8CCC0;padding-top:26px;display:flex;flex-direction:column;gap:12px">
+              <span style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B665F">Modalidade de atendimento *</span>
+              <div role="group" aria-label="Modalidade" style="display:flex;flex-wrap:wrap;gap:10px">
+                <sc-for list="{{ modalidades }}" as="m" hint-placeholder-count="3">
+                  <button type="button" onClick="{{ m.pick }}" aria-pressed="{{ m.on }}" style="font-family:Montserrat,sans-serif;font-size:13.5px;color:{{ m.color }};background:{{ m.bg }};border:1px solid {{ m.border }};border-radius:999px;padding:11px 22px;cursor:pointer;transition:background .2s,color .2s">{{ m.nome }}</button>
+                </sc-for>
+              </div>
+              <sc-if value="{{ eModal }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font-size:12.5px;color:#98553F">Escolha uma modalidade para continuar.</span></sc-if>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:12px">
+              <span style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B665F">O que você tem vivido <span style="text-transform:none;letter-spacing:0;color:#80786F">(opcional)</span></span>
+              <div role="group" aria-label="Temas" style="display:flex;flex-wrap:wrap;gap:10px">
+                <sc-for list="{{ temas }}" as="t" hint-placeholder-count="10">
+                  <button type="button" onClick="{{ t.toggle }}" aria-pressed="{{ t.on }}" style="font-family:Montserrat,sans-serif;font-size:13.5px;font-weight:300;color:{{ t.color }};background:{{ t.bg }};border:1px solid {{ t.border }};border-radius:999px;padding:11px 20px;cursor:pointer;transition:background .2s,color .2s">{{ t.nome }}</button>
+                </sc-for>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:12px">
+              <span style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B665F">Melhores turnos <span style="text-transform:none;letter-spacing:0;color:#80786F">(opcional)</span></span>
+              <div role="group" aria-label="Turnos" style="display:flex;flex-wrap:wrap;gap:10px">
+                <sc-for list="{{ turnos }}" as="t" hint-placeholder-count="3">
+                  <button type="button" onClick="{{ t.toggle }}" aria-pressed="{{ t.on }}" style="font-family:Montserrat,sans-serif;font-size:13.5px;color:{{ t.color }};background:{{ t.bg }};border:1px solid {{ t.border }};border-radius:999px;padding:11px 22px;cursor:pointer;transition:background .2s,color .2s">{{ t.nome }}</button>
+                </sc-for>
+              </div>
+              <span style="font-size:12.5px;color:#80786F">Atendimento de segunda a sexta, das 7h às 20h.</span>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:18px">
+              <div style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:8px">
+                <label for="t-tempo" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B665F">Há quanto tempo isso acontece?</label>
+                <select id="t-tempo" class="tl-campo" value="{{ tempo }}" onChange="{{ setTempo }}">
+                  <option value="">Prefiro não responder</option>
+                  <option value="Há poucas semanas">Há poucas semanas</option>
+                  <option value="Há alguns meses">Há alguns meses</option>
+                  <option value="Há mais de um ano">Há mais de um ano</option>
+                  <option value="Há muitos anos">Há muitos anos</option>
+                </select>
+              </div>
+              <div style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:8px">
+                <label for="t-antes" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B665F">Já fez psicoterapia antes?</label>
+                <select id="t-antes" class="tl-campo" value="{{ antes }}" onChange="{{ setAntes }}">
+                  <option value="">Prefiro não responder</option>
+                  <option value="Nunca fiz psicoterapia">Nunca fiz psicoterapia</option>
+                  <option value="Já fiz, mas não estou em acompanhamento">Já fiz, mas não estou em acompanhamento</option>
+                  <option value="Estou em acompanhamento no momento">Estou em acompanhamento no momento</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <label for="t-conta" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B665F">Quer contar um pouco mais? <span style="text-transform:none;letter-spacing:0;color:#80786F">(opcional)</span></label>
+              <textarea id="t-conta" class="tl-campo" rows="4" placeholder="Escreva com suas palavras. Não precisa organizar — pode ser do jeito que vier." value="{{ conta }}" onChange="{{ setConta }}" style="resize:vertical"></textarea>
+            </div>
+          </div>
+        </sc-if>
+
+        <!-- ETAPA 2 — REVISAR E ENVIAR -->
+        <sc-if value="{{ e2 }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;gap:22px">
+            <div>
+              <h2 style="font-family:'Playfair Display',serif;font-weight:500;font-size:23px;margin:0">Revise e envie</h2>
+              <p style="font-size:14px;font-weight:300;color:#6B665F;line-height:1.7;margin:8px 0 0">Este é o texto que será aberto no WhatsApp. Você ainda pode editá-lo lá antes de enviar.</p>
+            </div>
+            <div style="background:#F2E7DF;border:1px solid #D8CCC0;border-radius:8px;padding:20px 22px;font-size:14.5px;font-weight:300;line-height:1.85;color:#4E4A45;white-space:pre-wrap">{{ resumo }}</div>
+            <div style="background:#FFFFFF;border:1px solid #D8CCC0;border-radius:8px;padding:18px 20px;display:flex;flex-direction:column;gap:12px">
+              <label style="display:flex;gap:12px;align-items:flex-start;font-size:14px;font-weight:300;line-height:1.75;color:#4E4A45;cursor:pointer">
+                <input type="checkbox" checked="{{ aceite }}" onChange="{{ setAceite }}" style="margin-top:3px;width:18px;height:18px;accent-color:#B76F59;flex-shrink:0">
+                <span>Entendo que este questionário é um contato inicial, <strong style="font-weight:500;color:#383838">não é uma avaliação psicológica</strong> e não substitui atendimento. Concordo em enviar estas informações pelo WhatsApp. *</span></label>
+              <sc-if value="{{ eAceite }}" hint-placeholder-val="{{ false }}"><span role="alert" style="font-size:12.5px;color:#98553F">É necessário concordar para enviar.</span></sc-if>
+            </div>
+            <div style="background:#F7EDE7;border-left:3px solid #B76F59;border-radius:6px;padding:16px 18px;font-size:13.5px;font-weight:300;line-height:1.8;color:#4E4A45">
+              Este site não oferece atendimento de emergência. Se você estiver em sofrimento intenso ou pensando em se machucar, ligue <a href="tel:188" style="color:#98553F;border-bottom:1px solid #C8B8A6">188 (CVV — 24h, gratuito)</a> ou procure o serviço de saúde mais próximo.
+            </div>
+          </div>
+        </sc-if>
+
+        <!-- NAVEGAÇÃO -->
+        <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;border-top:1px solid #D8CCC0;padding-top:22px">
+          <sc-if value="{{ podeVoltar }}" hint-placeholder-val="{{ false }}">
+            <button type="button" onClick="{{ voltar }}" style="font-size:13.5px;font-weight:500;color:#6B665F;background:none;border:none;cursor:pointer;padding:12px 4px;font-family:Montserrat,sans-serif" style-hover="color:#98553F">← Voltar</button>
+          </sc-if>
+          <button type="submit" style="margin-left:auto;display:flex;align-items:center;gap:10px;font-family:Montserrat,sans-serif;font-size:14px;font-weight:500;letter-spacing:.04em;color:#FFFFFF;background:#B76F59;border:none;padding:16px 30px;border-radius:6px;cursor:pointer;transition:background .3s" style-hover="background:#98553F">
+            <sc-if value="{{ ultima }}" hint-placeholder-val="{{ false }}">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </sc-if>
+            {{ rotuloBotao }}
+          </button>
+        </div>
+      </form>
+
+      <p style="font-size:12.5px;font-weight:300;color:#6B665F;line-height:1.8;margin:20px 0 0;text-align:center">Suas respostas ficam apenas no seu navegador e são usadas somente para montar a mensagem do WhatsApp — nada é armazenado ou enviado a servidores deste site. <a href="PoliticaPrivacidade.dc.html" style="color:#B76F59;border-bottom:1px solid #C8B8A6" style-hover="color:#98553F">Política de Privacidade</a>.</p>
+      <p style="font-size:13.5px;color:#6B665F;text-align:center;margin:14px 0 0">Prefere falar direto? <button onClick="{{ falarDireto }}" style="background:none;border:none;padding:0;cursor:pointer;font-family:Montserrat,sans-serif;font-size:13.5px;font-weight:500;color:#B76F59;min-height:0" style-hover="color:#98553F">Me chame no WhatsApp →</button></p>
+    </div>
+  </section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = {
+    etapa: 1, tentou: false, enviando: false,
+    nome: '', idade: '', cidade: '',
+    temas: [], tempo: '', conta: '',
+    modalidade: '', turnos: [], antes: '',
+    aceite: false
+  };
+
+  NOMES = ['Suas respostas', 'Revisar e enviar'];
+  TEMAS = ['Ansiedade','Preocupação excessiva','Insegurança','Baixa autoestima','Tristeza ou desânimo','Perdas e luto','Mudanças importantes','Enfrentamento de diagnóstico','Autoconhecimento','Ainda não sei nomear'];
+  MODALIDADES = ['Online','Presencial (Recife)','Tanto faz'];
+  TURNOS = ['Manhã (7h–12h)','Tarde (12h–18h)','Noite (18h–20h)'];
+
+  valida(etapa) {
+    const idade = parseInt(this.state.idade, 10);
+    if (etapa === 1) return {
+      nome: this.state.nome.trim().length >= 2,
+      idade: !isNaN(idade) && idade >= 15 && idade <= 110,
+      modalidade: !!this.state.modalidade
+    };
+    if (etapa === 2) return { aceite: !!this.state.aceite };
+    return {};
+  }
+  okEtapa(etapa) { return Object.values(this.valida(etapa)).every(Boolean); }
+
+  aoTopoDoForm() {
+    try {
+      const el = document.getElementById('tl-form');
+      if (!el) return;
+      const y = el.getBoundingClientRect().top + window.scrollY - 96;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+    } catch (e) {}
+  }
+
+  montaResumo() {
+    const s = this.state, L = [];
+    L.push('Olá, Thaís! Vim pelo site e preenchi a triagem inicial.');
+    L.push('');
+    L.push('• Nome: ' + s.nome.trim());
+    L.push('• Idade: ' + s.idade + ' anos');
+    if (s.cidade.trim()) L.push('• Cidade: ' + s.cidade.trim());
+    if (s.temas.length) L.push('• O que tenho vivido: ' + s.temas.join(', '));
+    if (s.tempo) L.push('• Há quanto tempo: ' + s.tempo);
+    if (s.antes) L.push('• Psicoterapia anterior: ' + s.antes);
+    L.push('• Modalidade preferida: ' + (s.modalidade || 'a definir'));
+    if (s.turnos.length) L.push('• Melhores turnos: ' + s.turnos.join(', '));
+    if (s.conta.trim()) { L.push(''); L.push('Um pouco mais sobre o momento:'); L.push(s.conta.trim()); }
+    L.push('');
+    L.push('Gostaria de saber sobre disponibilidade de horários e valor da sessão. Obrigada(o)!');
+    return L.join('\n');
+  }
+
+  renderVals() {
+    const cfg = window.TL_CONFIG || {};
+    const s = this.state;
+    const v = this.valida(s.etapa);
+    const t = s.tentou;
+    const idadeNum = parseInt(s.idade, 10);
+    const chip = on => ({ bg: on ? '#B76F59' : 'transparent', color: on ? '#FFFFFF' : '#4E4A45', border: on ? '#B76F59' : '#C8B8A6' });
+    const rotulos = ['Ver minha mensagem', 'Enviar pelo WhatsApp'];
+
+    return {
+      passos: this.NOMES.map((nome, i) => ({
+        n: i + 1, nome,
+        atual: s.etapa === i + 1 ? 'step' : 'false',
+        cls: s.etapa === i + 1 ? 'on' : (s.etapa > i + 1 ? 'ok' : '')
+      })),
+      e1: s.etapa === 1, e2: s.etapa === 2,
+      podeVoltar: s.etapa > 1,
+      ultima: s.etapa === 2,
+      rotuloBotao: rotulos[s.etapa - 1],
+
+      nome: s.nome, idade: s.idade, cidade: s.cidade, tempo: s.tempo, conta: s.conta, antes: s.antes, aceite: s.aceite,
+      setNome: e => this.setState({ nome: e.target.value }),
+      setIdade: e => this.setState({ idade: e.target.value }),
+      setCidade: e => this.setState({ cidade: e.target.value }),
+      setTempo: e => this.setState({ tempo: e.target.value }),
+      setConta: e => this.setState({ conta: e.target.value }),
+      setAntes: e => this.setState({ antes: e.target.value }),
+      setAceite: e => this.setState({ aceite: e.target.checked }),
+
+      eNome: t && s.etapa === 1 && !v.nome,
+      eIdade: t && s.etapa === 1 && !v.idade,
+      eModal: t && s.etapa === 1 && !v.modalidade,
+      eAceite: t && s.etapa === 2 && !v.aceite,
+      menor15: !isNaN(idadeNum) && idadeNum > 0 && idadeNum < 15,
+      menor18: !isNaN(idadeNum) && idadeNum >= 15 && idadeNum < 18,
+
+      temas: this.TEMAS.map(nome => {
+        const on = s.temas.includes(nome);
+        return { nome, on, ...chip(on), toggle: () => this.setState(st => ({ temas: on ? st.temas.filter(x => x !== nome) : [...st.temas, nome] })) };
+      }),
+      modalidades: this.MODALIDADES.map(nome => {
+        const on = s.modalidade === nome;
+        return { nome, on, ...chip(on), pick: () => this.setState({ modalidade: nome }) };
+      }),
+      turnos: this.TURNOS.map(nome => {
+        const on = s.turnos.includes(nome);
+        return { nome, on, ...chip(on), toggle: () => this.setState(st => ({ turnos: on ? st.turnos.filter(x => x !== nome) : [...st.turnos, nome] })) };
+      }),
+
+      resumo: this.montaResumo(),
+
+      voltar: () => { this.setState(st => ({ etapa: Math.max(1, st.etapa - 1), tentou: false })); this.aoTopoDoForm(); },
+      avancar: e => {
+        e.preventDefault();
+        if (this.state.enviando) return;
+        const atual = this.state.etapa;
+        this.setState({ tentou: true });
+        if (!this.okEtapa(atual)) { this.aoTopoDoForm(); return; }
+        if (atual < 2) {
+          this.setState({ etapa: atual + 1, tentou: false });
+          this.aoTopoDoForm();
+          return;
+        }
+        this.setState({ enviando: true });
+        if (cfg.abrirWhats) cfg.abrirWhats(this.montaResumo());
+        setTimeout(() => this.setState({ enviando: false }), 1200);
+      },
+      falarDireto: () => cfg.abrirWhats && cfg.abrirWhats('Olá, Thaís. Vim pelo site e gostaria de saber mais sobre o atendimento psicológico.')
+    };
+  }
+}
+</script>
+</body>
+</html>

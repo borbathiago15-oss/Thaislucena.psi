@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Como funciona a psicoterapia | Thaís Lucena, Psicóloga Clínica</title>
+<meta name="description" content="Do primeiro contato pelo WhatsApp à construção do processo terapêutico: entenda cada etapa do atendimento psicológico com Thaís Lucena, online e presencial em Recife.">
+<link rel="canonical" href="https://thaislucenapsi.com.br/ComoFunciona.dc.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thaís Lucena — Psicóloga Clínica">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://thaislucenapsi.com.br/ComoFunciona.dc.html">
+<meta property="og:title" content="Como funciona a psicoterapia | Thaís Lucena">
+<meta property="og:description" content="Do primeiro contato pelo WhatsApp à construção do processo terapêutico: entenda cada etapa do atendimento psicológico com Thaís Lucena, online e presencial em Recife.">
+<meta property="og:image" content="https://thaislucenapsi.com.br/assets/og-thais-lucena.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Como funciona a psicoterapia | Thaís Lucena">
+<meta name="twitter:description" content="Do primeiro contato pelo WhatsApp à construção do processo terapêutico: entenda cada etapa do atendimento psicológico com Thaís Lucena, online e presencial em Recife.">
+<meta name="twitter:image" content="https://thaislucenapsi.com.br/assets/og-thais-lucena.jpg">
+<meta name="theme-color" content="#F2E7DF">
+<meta name="author" content="Thaís Lucena — CRP 02/34594">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/tl-icon-192.png">
+<link rel="apple-touch-icon" href="assets/tl-icon-180.png">
+<link rel="stylesheet" href="tl-theme.css">
+<script src="tl-config.js"></script>
+<script src="tl-motion.js"></script>
+</helmet>
+<dc-import name="Nav" active="como" hint-size="100%,0px"></dc-import>
+<main style="padding-top:86px">
+
+  <section data-screen-label="Abertura" aria-label="Como funciona" style="background:#F2E7DF;padding:clamp(56px,8vw,104px) clamp(20px,4vw,48px) clamp(40px,6vw,64px)">
+    <div style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:22px">
+      <span style="font-size:11px;letter-spacing:.30em;text-transform:uppercase;color:#B76F59">Como Funciona</span>
+      <h1 style="font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(30px,4vw,52px);line-height:1.18;margin:0;text-wrap:pretty">Um caminho que começa com uma conversa.</h1>
+      <p style="font-size:17px;font-weight:300;line-height:1.9;color:#4E4A45;margin:0;text-wrap:pretty">Não é preciso saber exatamente o que dizer para começar. O processo é construído passo a passo, no seu tempo — no atendimento online ou presencial.</p>
+    </div>
+  </section>
+
+  <section data-screen-label="Etapas" aria-label="Etapas do atendimento" style="background:#F2E7DF;padding:0 clamp(20px,4vw,48px) clamp(64px,9vw,120px)">
+    <div style="max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:0">
+      <sc-for list="{{ etapas }}" as="et" hint-placeholder-count="4">
+        <div style="display:flex;gap:clamp(20px,4vw,44px);align-items:flex-start;border-top:1px solid #C8B8A6;padding:clamp(28px,4vw,42px) 0">
+          <span style="font-family:'Playfair Display',serif;font-size:clamp(34px,5vw,56px);color:#C89483;line-height:1;flex-shrink:0;min-width:64px">{{ et.num }}</span>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <h2 style="font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(21px,2.4vw,28px);margin:0;color:#383838;line-height:1.35">{{ et.titulo }}</h2>
+            <p style="font-size:16px;font-weight:300;line-height:1.9;color:#4E4A45;margin:0;text-wrap:pretty">{{ et.texto }}</p>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section data-screen-label="Informações práticas" aria-label="Informações práticas" style="background:#FFFFFF;padding:clamp(64px,9vw,120px) clamp(20px,4vw,48px)">
+    <div style="max-width:1100px;margin:0 auto">
+      <div style="max-width:620px;display:flex;flex-direction:column;gap:16px;margin-bottom:clamp(34px,5vw,54px)">
+        <span style="font-size:11px;letter-spacing:.30em;text-transform:uppercase;color:#B76F59">Informações práticas</span>
+        <h2 style="font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(25px,2.9vw,38px);line-height:1.28;margin:0;text-wrap:pretty">O que você precisa saber antes de começar.</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1px solid #D8CCC0">
+        <sc-for list="{{ infos }}" as="i" hint-placeholder-count="6">
+          <div style="padding:26px 22px;border-left:1px solid #D8CCC0;display:flex;flex-direction:column;gap:8px">
+            <span style="font-size:11px;letter-spacing:.20em;text-transform:uppercase;color:#7B8278">{{ i.rotulo }}</span>
+            <span style="font-family:'Playfair Display',serif;font-size:20px;color:#383838;line-height:1.4">{{ i.valor }}</span>
+          </div>
+        </sc-for>
+      </div>
+      <p style="font-size:14.5px;font-weight:300;color:#4E4A45;margin:clamp(28px,4vw,40px) 0 0;max-width:660px;line-height:1.9">O valor da sessão é informado diretamente pelo WhatsApp, junto com a disponibilidade de horários. <a href="FAQ.dc.html" style="color:#B76F59;border-bottom:1px solid #B76F59" style-hover="color:#98553F">Veja as perguntas frequentes →</a></p>
+    </div>
+  </section>
+
+  <section data-screen-label="Triagem" aria-label="Triagem inicial" style="background:#383838;padding:clamp(56px,8vw,104px) clamp(20px,4vw,48px);text-align:center">
+    <div style="max-width:660px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:20px">
+      <span style="font-size:11px;letter-spacing:.30em;text-transform:uppercase;color:#C89483">Antes do primeiro contato</span>
+      <h2 style="font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(26px,3vw,40px);line-height:1.25;margin:0;color:#FFFFFF;text-wrap:pretty">Quer organizar suas ideias antes de conversar?</h2>
+      <p style="font-size:16px;font-weight:300;line-height:1.9;color:#F2E7DF;margin:0;text-wrap:pretty">Responda a um breve questionário de pré-atendimento. Ao final, suas respostas viram uma mensagem pronta que você mesma(o) envia pelo WhatsApp.</p>
+      <a href="Triagem.dc.html" style="font-size:14px;font-weight:500;letter-spacing:.04em;color:#383838;background:#F2E7DF;padding:16px 32px;border-radius:6px" style-hover="background:#FFFFFF;color:#383838">Fazer a triagem inicial</a>
+    </div>
+  </section>
+
+  <section data-screen-label="CTA" aria-label="Vamos conversar" style="background:#F2E7DF;padding:clamp(64px,9vw,120px) clamp(20px,4vw,48px);text-align:center">
+    <div style="max-width:640px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:22px">
+      <h2 style="font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(28px,3.4vw,44px);line-height:1.2;margin:0">Vamos conversar?</h2>
+      <p style="font-size:16.5px;font-weight:300;line-height:1.9;color:#4E4A45;margin:0;text-wrap:pretty">O primeiro passo é uma conversa pelo WhatsApp — sem compromisso, no seu tempo.</p>
+      <button onClick="{{ falarWhats }}" style="display:flex;align-items:center;gap:10px;font-family:Montserrat,sans-serif;font-size:14px;font-weight:500;letter-spacing:.04em;color:#FFFFFF;background:#B76F59;border:none;padding:16px 34px;border-radius:6px;cursor:pointer;transition:background .3s" style-hover="background:#98553F">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+        Vamos conversar
+      </button>
+      <span style="font-size:13.5px;color:#6B665F">Telefone e WhatsApp: <a href="{{ telHref }}" style="color:#383838;border-bottom:1px solid #C8B8A6" style-hover="color:#98553F">{{ telefone }}</a></span>
+    </div>
+  </section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    const cfg = window.TL_CONFIG || {};
+    return {
+      telefone: cfg.telefone || '',
+      telHref: 'tel:' + (cfg.telefoneLink || ''),
+      falarWhats: () => cfg.abrirWhats && cfg.abrirWhats('Olá, Thaís. Vim pelo site e gostaria de saber como funciona o atendimento psicológico.'),
+      etapas: [
+        { num: '01', titulo: 'Primeiro contato', texto: 'O contato pode acontecer pelo WhatsApp, no momento que fizer sentido para você. Não é preciso explicar tudo de uma vez — basta dizer que gostaria de saber mais.' },
+        { num: '02', titulo: 'Conversa inicial', texto: 'Nesse momento, você conhece melhor o meu trabalho, tira dúvidas sobre o atendimento e verifica a disponibilidade de horários, escolhendo entre a modalidade online e a presencial.' },
+        { num: '03', titulo: 'Primeira sessão', texto: 'É o início da construção do nosso trabalho terapêutico: um momento de acolhimento, escuta e compreensão da sua história e do seu momento atual. Também conversamos sobre suas expectativas e sobre como funciona o processo. A sessão acontece online, pelo Google Meet, ou presencialmente, em Recife — PE.' },
+        { num: '04', titulo: 'Construção do processo', texto: 'A partir dessa compreensão inicial, definimos juntos os objetivos da psicoterapia e os caminhos que poderão ser trabalhados. O processo é construído no seu ritmo, respeitando sua individualidade e suas necessidades.' }
+      ],
+      infos: [
+        { rotulo: 'Duração', valor: 'Aproximadamente 50 minutos' },
+        { rotulo: 'Frequência', valor: 'Semanal, conforme a demanda' },
+        { rotulo: 'Modalidades', valor: 'Online e presencial' },
+        { rotulo: 'Plataforma (online)', valor: 'Google Meet' },
+        { rotulo: 'Dias e horários', valor: 'Segunda a sexta, das 7h às 20h' },
+        { rotulo: 'Pagamento', valor: 'Pix' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

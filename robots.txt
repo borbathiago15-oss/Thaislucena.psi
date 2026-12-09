@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /Triagem.dc.html
+Disallow: /PoliticaPrivacidade.dc.html
+
+Sitemap: https://thaislucenapsi.com.br/sitemap.xml

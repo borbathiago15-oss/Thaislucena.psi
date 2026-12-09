@@ -1,0 +1,6 @@
+# Backups e temporários — não versionar
+_backup_*/
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini

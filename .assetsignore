@@ -1,0 +1,12 @@
+# Arquivos do repositório que NÃO devem ir para o site publicado
+.gitignore
+.assetsignore
+README.md
+LEIA-ME.md
+PUBLICAR.md
+wrangler.jsonc
+.htaccess
+netlify.toml
+vercel.json
+.github
+_backup_*
